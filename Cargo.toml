@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2024"
 license = "MPL-2.0"
 description = "An application for the COSMIC™ desktop"
-repository = "https://github.com/pop-os/cosmic-app-template"
+repository = "https://github.com/CrayonChimp/cosmic-ssh-applet"
 
 [build-dependencies]
 xdgen = "0.1"

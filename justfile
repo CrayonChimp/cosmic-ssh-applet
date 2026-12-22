@@ -1,8 +1,8 @@
 name := 'cosmic-ssh-applet'
-appid := 'com.github.pop-os.cosmic-app-template'
+appid := 'com.github.crayonchimp.CosmicSshApplet'
 
 rootdir := ''
-prefix := '/usr'
+prefix := env('HOME') + '/.local'
 
 appdata := appid + '.metainfo.xml'
 desktop := appid + '.desktop'

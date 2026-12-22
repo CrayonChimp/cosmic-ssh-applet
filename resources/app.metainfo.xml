@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>com.github.pop-os.cosmic-app-template</id>
+  <id>com.github.crayonchimp.CosmicSshApplet</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MPL-2.0</project_license>
   <name>Cosmic Ssh Applet</name>
   <summary>An application for the COSMIC™ desktop</summary>
   <icon type="remote" width="64" height="64" scale="1">
-    https://github.com/pop-os/cosmic-app-template/raw/main/resources/icons/hicolor/scalable/apps/icon.svg
+    https://github.com/CrayonChimp/cosmic-ssh-applet/raw/main/resources/icon.svg
   </icon>
-  <url type="vcs-browser">https://github.com/pop-os/cosmic-app-template</url>
-  <launchable type="desktop-id">com.github.pop-os.cosmic-app-template.desktop</launchable>
+  <url type="vcs-browser">https://github.com/CrayonChimp/cosmic-ssh-applet</url>
+  <launchable type="desktop-id">com.github.crayonchimp.CosmicSshApplet.desktop</launchable>
   <provides>
     <id>com.system76.CosmicApplet</id>
     <binaries>

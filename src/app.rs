@@ -69,7 +69,7 @@ impl cosmic::Application for AppModel {
     type Flags = ();
     type Message = Message;
 
-    const APP_ID: &'static str = "com.github.pop-os.cosmic-app-template";
+    const APP_ID: &'static str = "com.github.crayonchimp.CosmicSshApplet";
 
     fn core(&self) -> &cosmic::Core {
         &self.core

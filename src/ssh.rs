@@ -79,6 +79,15 @@ pub fn connect(host: &str) -> io::Result<()> {
         .and_then(|name| name.to_str())
         .unwrap_or("");
 
+    if name == "kitty-session-launcher" {
+        Command::new(&terminal)
+            .arg("--")
+            .arg("ssh")
+            .arg(host)
+            .spawn()?;
+        return Ok(());
+    }
+
     if name == "kitty" {
         let mut session = String::from(
             "launch --type=os-window-dock --dock-edge=bottom --dock-size=1 --dock-skip-focus --spacing margin=4 --spacing padding-v=4 --spacing padding-h=2 /usr/bin/python3 -u /home/crayonchimp/.config/kitty/statusbar.py\n",

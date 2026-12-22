@@ -2,7 +2,7 @@
 Name=Cosmic Ssh Applet
 Comment=An application for the COSMIC™ desktop
 Type=Application
-Icon=com.github.pop-os.cosmic-app-template
+Icon=com.github.crayonchimp.CosmicSshApplet
 Exec=cosmic-ssh-applet %F
 Terminal=false
 StartupNotify=true
